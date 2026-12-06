@@ -114,7 +114,7 @@ tr.trouve td{background:#F1F9F4}
 <p>Un responsable de service présente à son équipe le nouvel outil de suivi des réclamations. La note compte <b>HUIT ERREURS</b> sur des participes présents et des adjectifs verbaux. Lisez-la attentivement : rien n'est signalé. Notez ensuite, dans les huit lignes ci-dessous, chaque erreur que vous repérez.</p>
 <div class="mail">
  <div class="ent"><b>Objet :</b> Nouvel outil de suivi des réclamations</div>
- <div class="txt"><p>Bonjour à tous,</p><p>Le nouvel outil de suivi des réclamations sera disponible lundi. Les résultats des tests sont <span class="err">convainquants</span><span class="cor"> convaincants</span><span class="nf">1</span> : le temps de traitement baisse nettement.</p><p>Les conseillers <span class="err">souhaitants</span><span class="cor"> souhaitant</span><span class="nf">2</span> une démonstration peuvent s'inscrire auprès de Julie. En vous <span class="err">fatigant</span><span class="cor"> fatiguant</span><span class="nf">3</span> un peu au début, vous gagnerez vite du temps.</p><p>Les dossiers <span class="err">précédants</span><span class="cor"> précédents</span><span class="nf">4</span> resteront consultables dans l'ancien outil. Les deux outils <span class="err">différents</span><span class="cor"> différant</span><span class="nf">5</span> par leur présentation, nous vous remettrons un guide.</p><p>Les clients les plus <span class="err">exigeant</span><span class="cor"> exigeants</span><span class="nf">6</span> recevront désormais un message automatique à chaque étape. Les notifications <span class="err">communicant</span><span class="cor"> communiquant</span><span class="nf">7</span> l'avancement du dossier partiront chaque soir.</p><p>Je compte sur vous pour signaler toute anomalie. Vos remarques seront <span class="err">précieuse</span><span class="cor"> précieuses</span><span class="nf">8</span> pour améliorer l'outil.</p><p>Je reste à votre écoute pour toute question.</p><p>Bien cordialement,</p><p>Marc Duval — Responsable du service clients</p></div>
+ <div class="txt"><p>Bonjour à tous,</p><p>Le nouvel outil de suivi des réclamations sera disponible lundi. Les résultats des tests sont <span class="err">convainquants</span><span class="cor"> convaincants</span><span class="nf">1</span> : le temps de traitement baisse nettement.</p><p>Les conseillers <span class="err">souhaitants</span><span class="cor"> souhaitant</span><span class="nf">2</span> une démonstration peuvent s'inscrire auprès de Julie. En vous <span class="err">fatigant</span><span class="cor"> fatiguant</span><span class="nf">3</span> un peu au début, vous gagnerez vite du temps.</p><p>Les dossiers <span class="err">précédants</span><span class="cor"> précédents</span><span class="nf">4</span> resteront consultables dans l'ancien outil. Les messages <span class="err">provocants</span><span class="cor"> provoquant</span><span class="nf">5</span> une réclamation seront transmis au service qualité.</p><p>Les clients les plus <span class="err">exigeant</span><span class="cor"> exigeants</span><span class="nf">6</span> recevront désormais un message automatique à chaque étape. Les notifications <span class="err">communicant</span><span class="cor"> communiquant</span><span class="nf">7</span> l'avancement du dossier partiront chaque soir.</p><p>Je compte sur vous pour signaler toute anomalie. Vos remarques <span class="err">concernants</span><span class="cor"> concernant</span><span class="nf">8</span> l'outil seront précieuses.</p><p>Je reste à votre écoute pour toute question.</p><p>Bien cordialement,</p><p>Marc Duval — Responsable du service clients</p></div>
 </div>
 </div>
 
@@ -388,12 +388,12 @@ const F = [
  },
  {
   "n": 5,
-  "faux": "différents",
-  "juste": "différant",
-  "fauxT": "différents",
-  "justeT": "différant",
-  "regle": "participe présent en -ant",
-  "pourquoi": "Les deux outils <b>ne</b> différant <b>pas</b> … : le test fonctionne, le mot a un sujet propre et un complément. Participe présent : <b>différant</b>, invariable."
+  "faux": "provocants",
+  "juste": "provoquant",
+  "fauxT": "provocants",
+  "justeT": "provoquant",
+  "regle": "participe présent (-quant)",
+  "pourquoi": "Les messages <b>ne</b> provoquant <b>pas</b> de réclamation… : le test fonctionne et le mot a un complément d'objet (une réclamation). Participe présent : <b>provoquant</b>, invariable, avec -quant. L'adjectif <b>provocant</b> (une attitude provocante) s'écrit avec -cant."
  },
  {
   "n": 6,
@@ -415,12 +415,12 @@ const F = [
  },
  {
   "n": 8,
-  "faux": "précieuse",
-  "juste": "précieuses",
-  "fauxT": "précieuse",
-  "justeT": "précieuses",
-  "regle": "accord de l'adjectif",
-  "pourquoi": "Vos remarques seront <b>précieuses</b> : l'adjectif s'accorde avec « remarques », féminin pluriel. Le test du féminin vaut pour tous les adjectifs."
+  "faux": "concernants",
+  "juste": "concernant",
+  "fauxT": "concernants",
+  "justeT": "concernant",
+  "regle": "participe présent",
+  "pourquoi": "Vos remarques <b>ne</b> concernant <b>pas</b> l'outil… : le test fonctionne et le mot a un complément d'objet (l'outil). Participe présent : <b>concernant</b>, invariable."
  }
 ];
 const LECONS = [{"t": "CE QUE CETTE NOTE MONTRE", "x": "Ces huit erreurs sont toutes invisibles à l'oral. Seuls les deux tests, « ne… pas » et le féminin, permettent de trancher."}, {"t": "CE QUE L'ÉQUIPE RETIENT", "x": "Une note truffée d'erreurs affaiblit le message : on s'interroge sur la rigueur de l'outil présenté."}, {"t": "LA MÉTHODE", "x": "Pour chaque mot en -ant : ne… pas ? participe, invariable. Féminin possible ? adjectif, accordé. Puis vérifiez l'orthographe dans le tableau des formes qui changent."}];
